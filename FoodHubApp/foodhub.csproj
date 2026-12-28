@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{21AC1EAE-3328-4FCE-A610-13B58953108F}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>foodhub</RootNamespace>
+    <AssemblyName>foodhub</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BIKE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BIKE.Designer.cs">
+      <DependentUpon>BIKE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Class codes\Bike Class.cs" />
+    <Compile Include="Class codes\Customer Class.cs" />
+    <Compile Include="Class codes\Dependent Class.cs" />
+    <Compile Include="Class codes\Ingredient Class.cs" />
+    <Compile Include="Class codes\Item Class.cs" />
+    <Compile Include="Class codes\ItemIngredient Class.cs" />
+    <Compile Include="Class codes\Order Class.cs" />
+    <Compile Include="Class codes\OrderItem Class.cs" />
+    <Compile Include="Class codes\Rider Class.cs" />
+    <Compile Include="Class codes\RiderAssignment Class.cs" />
+    <Compile Include="Class codes\Staff Class.cs" />
+    <Compile Include="Class codes\Theme Class.cs" />
+    <Compile Include="Com codes\Database connection.cs" />
+    <Compile Include="Com codes\FormNavigator.cs" />
+    <Compile Include="Com codes\IUD Codes.cs" />
+    <Compile Include="CUSTOMER.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CUSTOMER.Designer.cs">
+      <DependentUpon>CUSTOMER.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DEPENDENT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DEPENDENT.Designer.cs">
+      <DependentUpon>DEPENDENT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="INGREDIANT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="INGREDIANT.Designer.cs">
+      <DependentUpon>INGREDIANT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ITEM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ITEM.Designer.cs">
+      <DependentUpon>ITEM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ITEM_INGREDIENT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ITEM_INGREDIENT.Designer.cs">
+      <DependentUpon>ITEM_INGREDIENT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LOGINPAGE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LOGINPAGE.Designer.cs">
+      <DependentUpon>LOGINPAGE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HOMEPAGE.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HOMEPAGE.Designer.cs">
+      <DependentUpon>HOMEPAGE.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ORDER.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ORDER.Designer.cs">
+      <DependentUpon>ORDER.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ORDER_ITEM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ORDER_ITEM.Designer.cs">
+      <DependentUpon>ORDER_ITEM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RIDER ASSINGNMENT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RIDER ASSINGNMENT.Designer.cs">
+      <DependentUpon>RIDER ASSINGNMENT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RIDER.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RIDER.Designer.cs">
+      <DependentUpon>RIDER.cs</DependentUpon>
+    </Compile>
+    <Compile Include="STAFF.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="STAFF.Designer.cs">
+      <DependentUpon>STAFF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="THEME.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="THEME.Designer.cs">
+      <DependentUpon>THEME.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="BIKE.resx">
+      <DependentUpon>BIKE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CUSTOMER.resx">
+      <DependentUpon>CUSTOMER.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DEPENDENT.resx">
+      <DependentUpon>DEPENDENT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HOMEPAGE.resx">
+      <DependentUpon>HOMEPAGE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="INGREDIANT.resx">
+      <DependentUpon>INGREDIANT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ITEM.resx">
+      <DependentUpon>ITEM.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ITEM_INGREDIENT.resx">
+      <DependentUpon>ITEM_INGREDIENT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LOGINPAGE.resx">
+      <DependentUpon>LOGINPAGE.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ORDER.resx">
+      <DependentUpon>ORDER.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ORDER_ITEM.resx">
+      <DependentUpon>ORDER_ITEM.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="RIDER ASSINGNMENT.resx">
+      <DependentUpon>RIDER ASSINGNMENT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RIDER.resx">
+      <DependentUpon>RIDER.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="STAFF.resx">
+      <DependentUpon>STAFF.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="THEME.resx">
+      <DependentUpon>THEME.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\LOGIN.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\BACKGROUND.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DASHBORD PHOTO.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\LOGIN LOGO.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\LOGIN1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\LOGO.jpeg" />
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
